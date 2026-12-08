@@ -77,6 +77,14 @@
           "kind": "link"
         }
       ]
+    },
+    {
+      "date": "",
+      "who": "",
+      "series": "",
+      "graphic": "",
+      "body": "",
+      "files": []
     }
   ],
   "guide": [
@@ -109,5 +117,5 @@
     "url": "https://youtu.be/zrzpsyagEN0",
     "note": ""
   },
-  "updated": "2026-12-08T17:42:20.030Z"
+  "updated": "2026-12-08T17:53:46.882Z"
 }
