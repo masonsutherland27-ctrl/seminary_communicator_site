@@ -84,7 +84,13 @@
       "series": "",
       "graphic": "",
       "body": "",
-      "files": []
+      "files": [
+        {
+          "name": "Canva Series Template",
+          "url": "https://canva.link/8fh5i564ptyh081",
+          "kind": "link"
+        }
+      ]
     }
   ],
   "guide": [
@@ -117,5 +123,5 @@
     "url": "https://youtu.be/zrzpsyagEN0",
     "note": ""
   },
-  "updated": "2026-12-08T17:53:46.882Z"
+  "updated": "2026-12-08T17:53:59.108Z"
 }
